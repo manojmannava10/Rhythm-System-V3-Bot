@@ -1,5 +1,4 @@
-<img width="1044" height="498" alt="image" src="https://github.com/user-attachments/assets/178679a0-4419-44f9-9b53-4f4c2d03d478" />
-
+https://github.com/user-attachments/assets/3d7c1edd-bc42-4dd2-9e2c-e897af6af02f
 
 # Rhythm Bot
 
