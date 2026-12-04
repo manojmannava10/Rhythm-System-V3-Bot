@@ -1,3 +1,6 @@
+<img width="1044" height="498" alt="image" src="https://github.com/user-attachments/assets/178679a0-4419-44f9-9b53-4f4c2d03d478" />
+
+
 # Rhythm Bot
 
 An auto player for the Roblox rhythm game, for macOS. It watches the note lanes and presses the keys for you, including tap notes, hold notes and star power notes.
